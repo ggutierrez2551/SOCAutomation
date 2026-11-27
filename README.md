@@ -5,8 +5,10 @@
 This SOC Automation project aims to showcase the use of automated security operations, event monitoring and alerting, as well as incident response. By leverage Wazuh EDR for event monitoring and alerting, Shuffle as the SOAR tool, and TheHive as a centralized Incident Response and Case Management Platform, alerts/detections are generated automatically and sent directly to the responder as well as automatically generating an alert in TheHive to begin the response process.
 
 # Lab Topology
+[SOC Automation Lab Network_2.pdf](https://github.com/user-attachments/files/35532243/SOC.Automation.Lab.Network_2.pdf)
 
-![image](https://github.com/user-attachments/assets/008db881-ae1e-4d63-8c81-f6278c16e92b)
+## Incident Process Workflow
+[SOC Automation Lab Network.pdf](https://github.com/user-attachments/files/35532233/SOC.Automation.Lab.Network.pdf)
 
 
 # Tools and Utilities
