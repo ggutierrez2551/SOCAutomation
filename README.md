@@ -540,13 +540,14 @@ Go to the **<ossec_config>** section and create space directly under the **</glo
 
 ![Screenshot_(88)](https://github.com/user-attachments/assets/a1840697-3977-4fe2-9e34-b41a7d662ba8)
 
+<img width="762" height="618" alt="Screenshot (2353)" src="https://github.com/user-attachments/assets/843fdb89-c3f0-428e-9658-d219d3c97730" />
 
-![image 52](https://github.com/user-attachments/assets/ac0a5f3d-b97c-497d-8a98-6b4bd6dc9783)
 
 
 Replace the **<hook_url>** with the webhook that was copied in Shuffle earlier, and by default it has a “Level” of 3, meaning any alert with a level of 3 will be sent to Shuffle. Change this to the **Rule ID** of mimikatz (100002)
 
-![Screenshot_(90)](https://github.com/user-attachments/assets/a81b47ec-e5e4-49f9-969a-f38345a6a0dd)
+<img width="678" height="135" alt="Screenshot (2354)" src="https://github.com/user-attachments/assets/e09197ad-d6cc-48e8-999f-25368bccfede" />
+
 
 
 6. Save the config file and restart Wazuh
